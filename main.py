@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw a single-scene fridge-at-3-a.m. party as a 1024x1024 PNG.
+"""Draw the fridge-at-3-a.m. food party, single scene, as a 1024x1024 PNG.
 
 The make.fun entry contract is /output/entry.png.  An optional first
 argument overrides the output path, which is handy for local previews.
